@@ -171,7 +171,7 @@ header input {
 }
 
 /* Ultra small devices (400px and below) */
-@media (max-width: 400px) {
+@media (max-width: 430px) {
   .product-name { font-size: 16px; }
   .product-description { font-size: 12px; }
   .size-btn { font-size: 12px; padding: 5px 8px; }
